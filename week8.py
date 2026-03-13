@@ -76,8 +76,29 @@ School = input("enter a school name: ")
 char = School[::2] #jumps every 2 strings (steps on characters)
 print(f"Character index is {char}")
 '''
+
+'''
+EXERCISE 2 
 CC="1267-2546-7674-9672"
 CX ="XXXX-XXXX-XXXX-9672"
 print(CX)
 CN = CC[::-1]
 print(CN)
+'''
+# Original list
+shuffle = [5, 7, 10, 1, 2, 4, 9, 8, 3, 6]
+
+print("Shuffle list:", shuffle)
+
+# Sorting using loops (Bubble Sort)
+n = len(shuffle)
+
+for i in range(n):
+    for j in range(0, n - i - 1):
+        if shuffle[j] > shuffle[j + 1]:
+            # Swap values
+            temp = shuffle[j]
+            shuffle[j] = shuffle[j + 1]
+            shuffle[j + 1] = temp
+
+print("Sorted list:", shuffle)
